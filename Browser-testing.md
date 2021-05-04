@@ -9,4 +9,6 @@ Everything works as expected, all my html elements work as expected, my css look
 
 # Chrome mobile
 
-I added some text explaining what users are missing out on when they have JavaScript, notifications or all cookies disabled. So that the users can make a choice based on if they want the feature of subscribing to a poll and receiving a notification when it closes, or not. 
+Everything works as expected, my html elements work 
+
+#
